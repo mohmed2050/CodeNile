@@ -4,7 +4,7 @@ import { useApp } from '../context/AppContext';
 import { Eye, Play, RotateCcw, Plus, Minus, Shuffle } from 'lucide-react';
 
 export default function Visualizers() {
-  const { language: uiLang } = useLanguage();
+  const { language: uiLang, t } = useLanguage();
   const { addXp, addNotification } = useApp();
   const isAr = uiLang === "ar";
 

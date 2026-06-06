@@ -5,7 +5,7 @@ import { executeSQLQuery } from '../utils/mockSQL';
 import { Database, Network, Braces, Terminal, HelpCircle, Code2 } from 'lucide-react';
 
 export default function Playgrounds() {
-  const { language: uiLang } = useLanguage();
+  const { language: uiLang, t } = useLanguage();
   const { addXp, addNotification } = useApp();
   const isAr = uiLang === "ar";
 

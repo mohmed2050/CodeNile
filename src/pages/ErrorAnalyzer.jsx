@@ -5,7 +5,7 @@ import { analyzeErrorMock } from '../utils/mockAI';
 import { Bug, Terminal, Play, Clipboard, HelpCircle } from 'lucide-react';
 
 export default function ErrorAnalyzer() {
-  const { language: uiLang } = useLanguage();
+  const { language: uiLang, t } = useLanguage();
   const { addXp, addNotification } = useApp();
   const isAr = uiLang === "ar";
 

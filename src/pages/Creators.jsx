@@ -4,7 +4,7 @@ import { useApp } from '../context/AppContext';
 import { FileText, Download, Printer, Code, Eye, RefreshCw, Copy } from 'lucide-react';
 
 export default function Creators() {
-  const { language: uiLang } = useLanguage();
+  const { language: uiLang, t } = useLanguage();
   const { addXp, addNotification } = useApp();
   const isAr = uiLang === "ar";
 
